@@ -1,0 +1,54 @@
+
+
+
+
+footer{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     border-width: thick;
+
+}
+
+
+
+.hkk button{
+
+      font-weight: 500;
+      color: white;
+      border: 2px solid rgb(255, 255, 255);
+      padding: 12px 25px;
+      font-family: 'Times New Roman', Times, serif;
+      border-radius: 30%;
+      border-radius: 20px;
+      background-color: #ece7dd;    
+    }
+
+
+
+.bottom button{
+
+   top: 100px;
+}
+.yassine{
+    display: flex;
+    flex-direction: row;
+}
+i{
+    height: 18px;
+}
+h4{
+    margin-top: 0px;
+}
+.f5{
+    display:flex ;
+    flex-direction: row;
+}
+.anoir{
+
+  padding-right: 10px;
+  }
+  body{
+    background-color: #520303;
+  }

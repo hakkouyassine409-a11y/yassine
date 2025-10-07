@@ -1,0 +1,14 @@
+.dodo{
+    border-style: double;
+     border-width: thick;
+     padding-left: 20px;
+     margin: 0px;
+     
+}
+.lafan button{
+    background-color: green;
+    margin: 20px;
+    font-size: 30px;
+    padding: 5px 200px;
+
+}
